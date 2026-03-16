@@ -1,0 +1,24 @@
+# Build output
+build/
+dist/
+*.spec.bak
+__pycache__/
+*.pyc
+*.pyo
+
+# User data (jangan di-commit — bisa berisi webhook URL)
+macro_settings.json
+macro.json
+
+# PyInstaller
+*.manifest
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Windows
+Thumbs.db
+desktop.ini
